@@ -12,7 +12,7 @@ export default async function handler(req, res) {
     const body = req.body;
     
     // Replace with your real Suno API provider URL
-    const apiResponse = await fetch("https://api.airforce/v1", {
+    const apiResponse = await fetch("https://api.airforce/v1/images/generations", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
